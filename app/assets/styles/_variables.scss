@@ -1,0 +1,93 @@
+// === Colors ===
+$color-white: #FFFFFF;
+$color-black: #080808;
+$color-dark: #171717;
+$color-grey: #767676;
+$color-light-grey: #EAEAEA;
+
+// Brand greens / teals
+$color-teal-dark: #118AB2;
+$color-teal: #3996A8;
+$color-teal-light: #7BBCC5;
+$color-green-teal: #39C5A3;
+
+// Gradients for sections
+$gradient-hero: conic-gradient(
+  from 219deg at 49% 52%,
+  rgba(165, 196, 174, 1) 5%,
+  rgba(86, 168, 191, 1) 11%,
+  rgba(85, 168, 191, 1) 13%,
+  rgba(88, 167, 191, 1) 28%,
+  rgba(255, 142, 170, 1) 57%,
+  rgba(255, 138, 108, 1) 69%,
+  rgba(255, 177, 117, 1) 76%,
+  rgba(255, 216, 126, 1) 95%
+);
+
+$gradient-cashback: conic-gradient(
+  from -51deg at 69% 27%,
+  rgba(255, 255, 255, 1) 5%,
+  rgba(123, 196, 185, 1) 46%,
+  rgba(59, 150, 165, 1) 59%,
+  rgba(98, 160, 155, 1) 69%,
+  rgba(54, 149, 166, 1) 76%,
+  rgba(255, 255, 255, 1) 97%,
+  rgba(46, 147, 169, 1) 98%
+);
+
+$gradient-international: conic-gradient(
+  from 198deg at 60% 44%,
+  rgba(73, 179, 159, 1) 14%,
+  rgba(57, 149, 166, 1) 64%,
+  rgba(56, 149, 167, 1) 85%,
+  rgba(58, 149, 166, 1) 94%
+);
+
+$gradient-security: conic-gradient(
+  from -51deg at 69% 27%,
+  rgba(255, 255, 255, 1) 5%,
+  rgba(138, 201, 185, 1) 48%,
+  rgba(121, 183, 172, 1) 52%,
+  rgba(98, 160, 155, 1) 57%,
+  rgba(59, 150, 165, 1) 59%,
+  rgba(54, 149, 166, 1) 76%,
+  rgba(46, 147, 169, 1) 87%,
+  rgba(255, 255, 255, 1) 93%
+);
+
+// === Typography ===
+$font-family: 'SF Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+// Font sizes
+$fs-10: 10px;
+$fs-12: 12px;
+$fs-14: 14px;
+$fs-16: 16px;
+$fs-18: 18px;
+$fs-20: 20px;
+$fs-36: 36px;
+$fs-72: 72px;
+
+// Font weights
+$fw-light: 274;
+$fw-regular: 400;
+$fw-medium: 510;
+$fw-semibold: 590;
+$fw-bold: 700;
+
+// === Sizing ===
+$page-width: 1440px;
+$content-width: 1200px;
+$content-padding: 120px;
+$header-height: 72px;
+
+// === Breakpoints ===
+$bp-desktop: 1440px;
+$bp-tablet: 1024px;
+$bp-mobile: 768px;
+
+// === Effects ===
+$blur-backdrop: blur(150px);
+$blur-large: blur(183.4px);
+$blur-medium: blur(92.05px);
+$blur-small: blur(65px);
