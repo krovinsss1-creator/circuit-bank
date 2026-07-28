@@ -22,3 +22,5 @@ logs
 .env
 .env.*
 !.env.example
+id_rsa
+id_rsa.pub
